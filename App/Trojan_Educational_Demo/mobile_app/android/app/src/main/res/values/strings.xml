@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Trojan Control (Éducatif)</string>
+    <string name="app_description">Application éducative de cybersécurité</string>
+    <string name="educational_warning">ATTENTION: Outil éducatif uniquement!</string>
+    <string name="security_notice">Conçu pour l\'apprentissage de la cybersécurité</string>
+    <string name="usage_restriction">Usage malveillant strictement interdit</string>
+</resources>

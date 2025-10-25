@@ -1,0 +1,56 @@
+{
+  "name": "TrojanControllerApp",
+  "version": "1.0.0",
+  "description": "Application mobile de contrôle pour trojan éducatif",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "start": "react-native start",
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "build": "react-native bundle --platform android --dev false --entry-file index.js --bundle-output android/app/src/main/assets/index.android.bundle",
+    "apk": "cd android && ./gradlew assembleRelease"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-native": "^0.72.0",
+    "@react-navigation/native": "^6.1.0",
+    "@react-navigation/stack": "^6.3.0",
+    "@react-navigation/bottom-tabs": "^6.5.0",
+    "react-native-screens": "^3.20.0",
+    "react-native-safe-area-context": "^4.5.0",
+    "react-native-gesture-handler": "^2.10.0",
+    "react-native-vector-icons": "^9.2.0",
+    "react-native-paper": "^5.8.0",
+    "react-native-maps": "^1.7.0",
+    "react-native-geolocation-service": "^5.3.0",
+    "react-native-push-notification": "^8.1.0",
+    "react-native-device-info": "^10.6.0",
+    "react-native-network-info": "^5.2.1",
+    "react-native-fs": "^2.20.0",
+    "react-native-sound": "^0.11.2",
+    "react-native-image-picker": "^5.3.0",
+    "react-native-permissions": "^3.8.0",
+    "react-native-contacts": "^7.0.8",
+    "react-native-sms": "^1.9.0",
+    "react-native-call-log": "^4.0.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "@babel/preset-env": "^7.20.0",
+    "@babel/runtime": "^7.20.0",
+    "metro-react-native-babel-preset": "^0.76.0"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "keywords": [
+    "react-native",
+    "trojan",
+    "cybersecurity",
+    "educational",
+    "remote-access"
+  ],
+  "author": "Cybersecurity Educational Team",
+  "license": "MIT"
+}
